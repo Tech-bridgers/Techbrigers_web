@@ -18,7 +18,7 @@ const teamMembers = [
     name: "Sikiru Selim",
     role: "Design lead",
     image: "/images/selim.jpg",
-    imagePosition: "center 25%",
+    imagePosition: "center 5%",
   },
   {
     name: "Adesina Yusuf",
