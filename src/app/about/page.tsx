@@ -8,22 +8,25 @@ export const metadata: Metadata = {
     "The people behind the products.",
 };
 const teamMembers = [
-    {
-      name: "Adelaja Emmanuel",
-      role: "Product strategy lead",
-      image: "/images/vic.jpg", // Ensure path matches your project structure
-    },
-    {
-      name: "Sikiru Selim",
-      role: "Design lead",
-      image: "/images/selim.jpg",
-    },
-    {
-      name: "Adesina Yusuf",
-      role: "Engineering lead",
-      image: "/images/yusluv.jpg",
-    },
-  ];
+  {
+    name: "Adelaja Emmanuel",
+    role: "Product strategy lead",
+    image: "/images/vic.jpg",
+    imagePosition: "center",
+  },
+  {
+    name: "Sikiru Selim",
+    role: "Design lead",
+    image: "/images/selim.jpg",
+    imagePosition: "center 25%",
+  },
+  {
+    name: "Adesina Yusuf",
+    role: "Engineering lead",
+    image: "/images/yusluv.jpg",
+    imagePosition: "center",
+  },
+];
 
 export default function About() {
   return (
@@ -217,29 +220,29 @@ export default function About() {
 
         {/* Team Grid */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {teamMembers.map((member, index) => (
-            <div key={index} className="flex flex-col">
-              {/* ADJUSTMENT 1: Image container is clean with just the image and hover effect */}
-              <div className="overflow-hidden rounded-xl bg-gray-100">
-                <img
-                  src={member.image}
-                  alt={member.name}
-                  className="aspect-[4/3] w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
-                />
-              </div>
+  {teamMembers.map((member) => (
+    <div key={member.name} className="flex flex-col">
+      <div className="aspect-[4/3] overflow-hidden rounded-xl bg-gray-100">
+        <img
+          src={member.image}
+          alt={member.name}
+          style={{ objectPosition: member.imagePosition }}
+          className="h-full w-full object-cover transition-transform duration-500 hover:scale-[1.03]"
+        />
+      </div>
 
-              {/* ADJUSTMENT 2: Added 'text-center' and spacing under the image */}
-              <div className="mt-4 text-center">
-                <h3 className="text-base font-bold text-[#080808] sm:text-lg">
-                  {member.name}
-                </h3>
-                <p className="text-xs text-[#273186] sm:text-sm font-medium mt-1">
-                  {member.role}
-                </p>
-              </div>
-            </div>
-          ))}
-        </div>
+      <div className="mt-4 text-center">
+        <h3 className="text-base font-bold text-[#080808] sm:text-lg">
+          {member.name}
+        </h3>
+
+        <p className="mt-1 text-xs font-medium text-[#273186] sm:text-sm">
+          {member.role}
+        </p>
+      </div>
+    </div>
+  ))}
+</div>
       </div>
     </section>
 
