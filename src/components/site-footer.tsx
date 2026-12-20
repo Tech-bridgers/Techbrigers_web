@@ -8,7 +8,7 @@ const CONNECT = [
   { label: "Twitter / X", href: "https://x.com" },
 ];
 
-const OFFICES = ["Lagos, Nigeria", "San Francisco, USA", "Mon–Fri, 9am–6pm"];
+const OFFICES = ["Lagos, Nigeria", "Mon–Fri, 9am–6pm"];
 
 export function SiteFooter() {
   return (
