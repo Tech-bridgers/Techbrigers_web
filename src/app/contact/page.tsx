@@ -8,7 +8,7 @@ const contactDetails = [
   {
     icon: Mail,
     title: "Email",
-    content: "hello@techbridgers.com",
+    content: "techbridgers0@gmail.com",
   },
   {
     icon: MapPin,
