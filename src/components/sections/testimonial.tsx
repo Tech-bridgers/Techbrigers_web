@@ -39,9 +39,9 @@ export function Testimonial() {
               />
             </div>
             <div className="text-center sm:text-left">
-              <p className="font-bold text-ink">Marcus Chen</p>
+              <p className="font-bold text-ink">John Conrad</p>
               <p className="text-sm text-muted">
-                VP of Operations, Northstar Global
+                CEO, Sheda
               </p>
             </div>
           </div>
