@@ -32,14 +32,14 @@ export function CTA() {
 
           <div className="mt-9 flex flex-row items-center justify-center gap-2 sm:gap-4">
             <MotionButton
-              href="mailto:hello@techbridgers.com"
+              href="mailto:techbridgers0@gmail.com"
               className="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-white px-3 py-2.5 text-[11px] font-semibold text-ink transition-colors hover:bg-white/90 sm:gap-2 sm:px-6 sm:py-3.5 sm:text-sm"
             >
               Initiate Project Discovery
               <ArrowRight className="h-3.5 w-3.5 sm:h-4 sm:w-4" />
             </MotionButton>
             <MotionButton
-              href="mailto:hello@techbridgers.com"
+              href="mailto:techbridgers0@gmail.com"
               className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-navy px-3 py-2.5 text-[11px] font-semibold text-white transition-colors hover:bg-navy-dark sm:px-6 sm:py-3.5 sm:text-sm"
             >
               Schedule Briefing

@@ -2,7 +2,7 @@ import { Container } from "./container";
 import { Logo } from "./logo";
 
 const CONNECT = [
-  { label: "hello@techbridgers.com", href: "mailto:hello@techbridgers.com" },
+  { label: "techbridgers0@gmail.com", href: "mailto:techbridgers0@gmail.com" },
   { label: "LinkedIn", href: "https://linkedin.com" },
   { label: "Instagram", href: "https://instagram.com" },
   { label: "Twitter / X", href: "https://x.com" },
