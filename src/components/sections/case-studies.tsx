@@ -4,37 +4,33 @@ import { ArrowRight } from "lucide-react";
 import { Container } from "../container";
 import { Badge } from "../badge";
 import { Reveal } from "../motion/reveal";
-
 const CASE_STUDIES = [
   {
-    image: "/images/case-finedge.jpg",
-    category: "Fintech • Web Application",
-    title: "FinEdge Banking",
+    image: "/images/aakids-parties.png",
+    category: "Events • Business Website",
+    title: "AA Kids Parties",
     description:
-      "A clearer way for growing teams to monitor cash flow and act on financial insights.",
+      "A vibrant website showcasing kids' party packages, event planning services, and memorable celebration experiences.",
+    url: "https://www.aakidsparties.com/",
   },
   {
-    image: "/images/case-marketloop.jpg",
-    category: "Ecommerce • Mobile App",
-    title: "MarketLoop",
+    image: "/images/asmaas-brand.png",
+    category: "E-commerce • Fashion",
+    title: "The Asmaa's Brand",
     description:
-      "A mobile marketplace that helps local brands manage orders and build repeat customers.",
+      "An elegant online shopping experience designed to showcase modest fashion collections and make browsing easier.",
+    url: "https://www.theasmaasbrand.com/",
   },
   {
-    image: "/images/case-carelink.jpg",
-    category: "Healthtech • MVP Prototype",
-    title: "CareLink Health",
+    image: "/images/sheda.png",
+    category: "PropTech • Web Application",
+    title: "Sheda",
     description:
-      "A focused patient coordination platform designed and launched in twelve weeks.",
-  },
-  {
-    image: "/images/case-foundry.jpg",
-    category: "SaaS • Product Design",
-    title: "Foundry Workspace",
-    description:
-      "A collaborative operations hub that turns fragmented workflows into one calm workspace.",
+      "A modern property technology platform built to simplify digital real estate experiences.",
+    url: "https://www.sheda.app",
   },
 ];
+
 
 export function CaseStudies() {
   return (
@@ -55,42 +51,61 @@ export function CaseStudies() {
             <ArrowRight className="h-4 w-4" />
           </Link>
         </Reveal>
-
         <div className="mt-14 grid gap-6 md:grid-cols-2">
           {CASE_STUDIES.map((item, index) => (
             <Reveal
               key={item.title}
               delay={(index % 2) * 0.1}
-              className="overflow-hidden rounded-3xl border border-black/5"
+              className="group overflow-hidden rounded-3xl border border-black/5 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl"
             >
-              <div className="relative aspect-600/338">
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  className="object-cover"
-                  sizes="(min-width: 768px) 560px, 90vw"
-                />
-              </div>
-              <div className="p-8">
+              <a
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Visit ${item.title} website`}
+              >
+                <div className="relative aspect-[600/338] overflow-hidden bg-slate-100">
+                  <Image
+                    src={item.image}
+                    alt={`${item.title} website preview`}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    sizes="(min-width: 768px) 560px, 90vw"
+                  />
+
+                  <div className="absolute right-5 top-5 flex h-10 w-10 items-center justify-center rounded-full bg-white text-navy shadow-md transition-transform duration-300 group-hover:rotate-45">
+                    <ArrowRight className="h-5 w-5" />
+                  </div>
+                </div>
+              </a>
+
+              <div className="p-6 sm:p-8">
                 <p className="text-xs font-bold tracking-wide text-navy uppercase">
                   {item.category}
                 </p>
+
                 <h3 className="mt-2 text-2xl font-bold text-ink">
                   {item.title}
                 </h3>
-                <p className="mt-3 text-muted">{item.description}</p>
-                <Link
-                  href="/work"
-                  className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-navy hover:underline"
+
+                <p className="mt-3 leading-7 text-muted">
+                  {item.description}
+                </p>
+
+                <a
+                  href={item.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-navy hover:underline"
                 >
-                  View Case Study
-                  <ArrowRight className="h-4 w-4" />
-                </Link>
+                  View Live Project
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </a>
               </div>
             </Reveal>
           ))}
         </div>
+
       </Container>
     </section>
   );
